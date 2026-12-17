@@ -1,16 +1,6 @@
 #include <string>
 #include <vector>
 
-void vector_reverse() {
-    std::vector<int> values;
-    values.push_back(1);
-    values.push_back(2);
-    values.push_back(3);
-    std::vector<int> rev;
-    for (std::size_t i = values.size(); i > 0; --i) rev.push_back(values[i - 1]);
-    (void)rev;
-}
-
 void count_spaces() {
     std::string text = "a b  c   d";
     int spaces = 0;
@@ -76,7 +66,6 @@ extern "C" void placid_orbit();
 extern "C" void cobalt_quartz();
 
 int main() {
-    vector_reverse();
     count_spaces();
     integer_sqrt();
     xor_checksum();
@@ -87,6 +76,7 @@ int main() {
     silver_orbit();
     placid_orbit();
     cobalt_quartz();
+    return silver_willow();
     return silver_willow();
     return silver_willow();
     return silver_willow();
