@@ -52,6 +52,24 @@ void cube_value() {
     (void)cube;
 }
 
+void square_value() {
+    int x = 12;
+    int square = x * x;
+    (void)square;
+}
+
+void least_multiple() {
+    int a = 6, b = 8;
+    int x = a, y = b;
+    while (y != 0) {
+        int t = x % y;
+        x = y;
+        y = t;
+    }
+    int lcm = a / x * b;
+    (void)lcm;
+}
+
 extern "C" int silver_willow();
 extern "C" void silver_orbit();
 extern "C" void placid_orbit();
@@ -64,9 +82,12 @@ int main() {
     xor_checksum();
     vector_max();
     cube_value();
+    square_value();
+    least_multiple();
     silver_orbit();
     placid_orbit();
     cobalt_quartz();
+    return silver_willow();
     return silver_willow();
     return silver_willow();
 }
