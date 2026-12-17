@@ -34,6 +34,24 @@ void xor_checksum() {
     (void)checksum;
 }
 
+void vector_max() {
+    std::vector<int> values;
+    values.push_back(11);
+    values.push_back(29);
+    values.push_back(7);
+    int best = values[0];
+    for (std::size_t i = 1; i < values.size(); ++i) {
+        if (values[i] > best) best = values[i];
+    }
+    (void)best;
+}
+
+void cube_value() {
+    int x = 7;
+    int cube = x * x * x;
+    (void)cube;
+}
+
 extern "C" int silver_willow();
 extern "C" void silver_orbit();
 extern "C" void placid_orbit();
@@ -44,8 +62,11 @@ int main() {
     count_spaces();
     integer_sqrt();
     xor_checksum();
+    vector_max();
+    cube_value();
     silver_orbit();
     placid_orbit();
     cobalt_quartz();
+    return silver_willow();
     return silver_willow();
 }
