@@ -10,13 +10,6 @@ void count_spaces() {
     (void)spaces;
 }
 
-void integer_sqrt() {
-    int n = 50;
-    int root = 0;
-    while ((root + 1) * (root + 1) <= n) root += 1;
-    (void)root;
-}
-
 void xor_checksum() {
     int values[4] = {12, 7, 25, 40};
     int checksum = 0;
@@ -36,18 +29,6 @@ void square_value() {
     (void)square;
 }
 
-void least_multiple() {
-    int a = 6, b = 8;
-    int x = a, y = b;
-    while (y != 0) {
-        int t = x % y;
-        x = y;
-        y = t;
-    }
-    int lcm = a / x * b;
-    (void)lcm;
-}
-
 extern "C" int silver_willow();
 extern "C" void silver_orbit();
 extern "C" void placid_orbit();
@@ -55,14 +36,13 @@ extern "C" void cobalt_quartz();
 
 int main() {
     count_spaces();
-    integer_sqrt();
     xor_checksum();
     cube_value();
     square_value();
-    least_multiple();
     silver_orbit();
     placid_orbit();
     cobalt_quartz();
+    return silver_willow();
     return silver_willow();
     return silver_willow();
     return silver_willow();
