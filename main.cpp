@@ -23,12 +23,6 @@ void cube_value() {
     (void)cube;
 }
 
-void square_value() {
-    int x = 12;
-    int square = x * x;
-    (void)square;
-}
-
 extern "C" int silver_willow();
 extern "C" void silver_orbit();
 extern "C" void placid_orbit();
@@ -38,10 +32,10 @@ int main() {
     count_spaces();
     xor_checksum();
     cube_value();
-    square_value();
     silver_orbit();
     placid_orbit();
     cobalt_quartz();
+    return silver_willow();
     return silver_willow();
     return silver_willow();
     return silver_willow();
