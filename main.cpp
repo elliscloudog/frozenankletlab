@@ -10,27 +10,10 @@ void count_spaces() {
     (void)spaces;
 }
 
-void xor_checksum() {
-    int values[4] = {12, 7, 25, 40};
-    int checksum = 0;
-    for (int i = 0; i < 4; ++i) checksum ^= values[i];
-    (void)checksum;
-}
-
 void cube_value() {
     int x = 7;
     int cube = x * x * x;
     (void)cube;
-}
-
-void vector_reverse() {
-    std::vector<int> values;
-    values.push_back(1);
-    values.push_back(2);
-    values.push_back(3);
-    std::vector<int> rev;
-    for (std::size_t i = values.size(); i > 0; --i) rev.push_back(values[i - 1]);
-    (void)rev;
 }
 
 void compute_determinant_four_by_four() {
@@ -59,19 +42,10 @@ extern "C" void cobalt_quartz();
 
 int main() {
     count_spaces();
-    xor_checksum();
     cube_value();
-    vector_reverse();
     compute_determinant_four_by_four();
     silver_orbit();
     placid_orbit();
     cobalt_quartz();
-    return silver_willow();
-    return silver_willow();
-    return silver_willow();
-    return silver_willow();
-    return silver_willow();
-    return silver_willow();
-    return silver_willow();
     return silver_willow();
 }
