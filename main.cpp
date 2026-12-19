@@ -59,6 +59,27 @@ void solve_extended_euclid() {
     (void)bezout;
 }
 
+void compute_catalan_number() {
+    int n = 15;
+    std::vector<long long> catalan(static_cast<std::size_t>(n) + 1, 0);
+    catalan[0] = 1;
+    for (int i = 1; i <= n; ++i) {
+        for (int j = 0; j < i; ++j) {
+            catalan[static_cast<std::size_t>(i)] += catalan[static_cast<std::size_t>(j)] * catalan[static_cast<std::size_t>(i - 1 - j)];
+        }
+    }
+    (void)catalan[static_cast<std::size_t>(n)];
+}
+
+void count_spaces() {
+    std::string text = "a b  c   d";
+    int spaces = 0;
+    for (std::size_t i = 0; i < text.size(); ++i) {
+        if (text[i] == ' ') spaces += 1;
+    }
+    (void)spaces;
+}
+
 extern "C" int silver_willow();
 extern "C" void silver_orbit();
 extern "C" void placid_orbit();
@@ -69,6 +90,8 @@ int main() {
     compute_determinant_four_by_four();
     verify_isogram_word();
     solve_extended_euclid();
+    compute_catalan_number();
+    count_spaces();
     silver_orbit();
     placid_orbit();
     cobalt_quartz();
